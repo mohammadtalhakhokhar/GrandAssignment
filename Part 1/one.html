@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    body{height: 100vh;
+    display: flex;
+justify-content: center;
+align-items: center;
+}
+.card{border: 1px solid orangered ; width: 280px; height: 620px; background-color:orangered ; border-radius: 8px;}
+.line{border: 1px solid white; margin: 10px; border-radius: 3px; background-color: coral; display: flex; align-items: center;
+margin-top: 10px;}
+.icon{border: 1px solid white ; background-color: coral; padding: -30px;margin: 10px; }
+label{width: 55px;}
+ 
+
+.h{color:brown; font-size: 20px; padding-top: 10px; padding-left: 10px;}
+.btn{display: flex; justify-content: center;}
+button{background-color:red; color: white; border-radius: 10px;}
+.btn :hover{background-color: yellow ; color:black;}
+
+</style>
+
+</head>
+<body>
+    <div class="card">
+        <div class="atm">
+            
+            <div class="h">step 1: your details</div>
+            <form >
+
+ <div class="line"><label for="name">Name</label>
+<input type="name" placeholder="First and last name"><br></div>
+
+ <div class="line"><label for="Email">Email</label>
+<input type="email" placeholder="example@domain.com"><br></div>
+
+
+
+<div class="line"><label for="phone">Phone</label>
+<input type="phone" placeholder="Eg +9234500000000"></div>
+
+
+ <div class="h">Step 2:Delivery address </div>
+<div class="line"><label for="Address">Address</label>
+<textarea name="Address" rows="3" cols="21"></textarea><br></div>
+
+
+
+<div class="line"><label for="Post code ">Post code</label>
+<input type="name"></div>
+
+
+<div class="line"><label for="Country">Country</label>
+<input type="country"></div>
+
+
+ <div class="h">Step 3: Card details</div>
+  <div class="icon"><label for="Card type">Card Type</label > <br> <br>
+  <input type="radio" name="card type" value="visa"><i class="fa-brands fa-cc-visa" style="font-size: 10px;"> </i>VISA
+ <input type="radio"  name="card type" value="Debit"> <i class="fa-solid fa-credit-card" style="font-size: 10px;"></i>Debit
+ <input type="radio"  name="card type" value="Mastercard"><i class="fa-brands fa-cc-mastercard" style="font-size: 10px;"></i>Mastercard </div>
+
+
+  <div class="line"><label for="Card number">Card number</label>
+ <input type="number"><br></div>
+
+ 
+  <div class="line"><label for="Security code">Security code</label>
+ <input type="number"><br></div>
+
+ <div class="line"><label for="name or card">Name or Card</label>
+ <input type="name" placeholder="Exact name as on the card"><br></div>
+
+
+  <div class="btn"><button name="BUY IT">BUY IT !</button></div>
+
+
+
+
+            </form>
+        </div>
+    </div>
+</body>
+</html>
